@@ -1,0 +1,57 @@
+<! DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Zadanie - classList</title>
+<style>
+.box {
+padding: 15px;
+border: 1px solid #333;
+
+.wazne {
+background-color: #ffe5e5;
+color: #900;
+font-weight: bold;
+
+.ukryte {
+display: none;
+
+</style>
+</head>
+<body>
+<div id="powiadomienie" class="box">Wiadomość systemowa</div>
+
+<script>
+    /*
+    Sprawdź za pomocą classList.contains('wazne'), czy element na początku
+     ma klasę wazne, i wyświetl wynik (istnieje lub nie istnieje).
+    */
+    let powiadomienie = document.getElementById("powiadomienie");
+    if(powiadomienie.classList.contains('wazne')){
+        document.write(`Istnieje`);
+    }else{
+        document.write(`Nie istnieje`);
+        powiadomienie.classList.add('wazne');
+    };
+    /*
+    Dodaj klasę wazne za pomocą classList.add('wazne’),
+     potem ponownie sprawdź classList.contains('wazne') i wyświetl wynik 
+    */
+    if(powiadomienie.classList.contains("wazne")){
+        document.write(`<BR>Istnieje`);
+    }else{
+        document.write(`<BR>Nie istnieje`);
+    };
+    /*
+    Usuń klasę box za pomocą classList.remove() i wyświetl aktualną 
+    listę klas (powiadomienie.classList.)
+    */
+    powiadomienie.classList.remove("box"); 
+    document.write(`<BR>Powiadomienie classlist:${powiadomienie.classList}`);
+    /*Toggle */
+    powiadomienie.classList.toggle("messi"); /* dodaje bo nie bylo */
+    powiadomienie.classList.toggle("wazne"); /* usuwa bo juz byla */
+    document.write(`<BR>Powiadomienie classlist:${powiadomienie.classList}`);
+</script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<! DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Zadanie - nawigacja po obiekcie</title>
+</head>
+<body>
+<ul id="menu">
+<li>Start</li>
+<li id="aktywny">Oferta</li>
+<li>Kontakt</li>
+</ul>
+
+<script>
+    let aktywny = document.getElementById("aktywny");
+       alert(aktywny.parentElement.tagName);
+    /*2*/
+    let menu = document.getElementById("menu");
+    document.write(`Ilosc dzieci pod rodzicem: ${menu.children.length}<BR>
+                    Piewsze dziecko: ${menu.firstElementChild.textContent}<BR>
+                    Ostatnie dziecko: ${menu.lastElementChild.textContent}   `)
+    /*3*/document.write(`<BR>Tekst poprzednie sasiana aktywny: ${aktywny.previousElementSibling.textContent}
+    <BR>Tekst nastepnego sasaida aktywny: ${aktywny.nextElementSibling.textContent}`);
+
+
+</script>
+</body>
+</html>

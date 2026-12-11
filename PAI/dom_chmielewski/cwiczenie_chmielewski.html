@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Strona</h2>
+    <p id="b" class="cos"></p>
+    <p id="c"></p>
+    <P id ="d">Halop <span style="display: none;"></span></P>
+    <p id ="wiadomosc">Stary tekst wachowskiego</p>
+    <p class="cos"></p>
+    <p class="cos"></p>
+    <script>
+        document.getElementById("b").innerText = "<b>Hej</b>";
+        document.getElementById("c").innerHTML = "<b>Hej</b>";
+        document.getElementById("d").textContent = "<b>Witajcie</b>"
+
+        document.getElementsByTagName("p")[1].textContent = "Zmienianoy drugi akapit" // mozna dac zmienna
+        let akapity = document.getElementsByTagName("p");
+        // akapity[1].textContent = "Zmioeniany akapit"
+        /*
+        for (let i = 0; i < akapity.length; i++) { 
+            akapity[i].textContent = ` Zmieniony akapit ${i + 1}`;   
+        }
+            */
+        let licznik = 1;
+        for (const element of akapity) {
+            element.textContent = ` Zmieniony akapit ${licznik}`;
+            licznik++;
+            
+        }
+        const el = document.getElementById("wiadomosc");
+         el.textContent = "Nowy tekst";
+
+
+        let klasy = document.getElementsByClassName("cos")
+       for (let i = 0; i < klasy.length; i++) {
+        klasy[i].textContent = ` Z KLASY NR ${i+ 1}`;
+        
+       };
+
+       </script>
+       <p class="tekst">pierwszy</p>
+       <p class="tekst">drugi</p>
+       <script>
+// PIERWSZY PASUJACY
+/*
+       document.querySelector(".tekst").textContent = "Zmieniony pierwszy";
+*/
+       // KAZDY PASUJACY
+       const wszystkie = document.querySelectorAll(".tekst");
+       wszystkie.forEach(function(el,i) {
+        el.textContent  = `Element nr ${i + 1}`;
+       });
+    
+       </script>
+
+       
+        
+
+    </script>
+    
+</body>
+</html>

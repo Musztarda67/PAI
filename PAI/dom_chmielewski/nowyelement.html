@@ -1,0 +1,36 @@
+<! DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Zadanie - tworzenie i dodawanie elementow</title>
+<style>
+.zadanie-item {
+padding: 8px 12px;
+margin: 6px 0;
+background-color: #eef4ff;
+border-left: 4px solid #2b6cb0;
+list-style: none;
+
+</style>
+</head>
+<body>
+<div id="lista-zadan"></div>
+
+<script>
+    let ListaZadan = document.getElementById("list-style");
+
+   let NowyEle =  document.createElement("li");
+
+   let NowyEle = document.getElementById("NowyEle");
+   NowyEle.textContent = "Powtorzyc DOM w JavaScript";
+   NowyEle.classList.add("zadanie-item");
+   NowyEle.setAttribute("id","zad-1");
+
+ListaZadan.appendChild(NowyEle);
+
+document.write(`<BR>Dodano element Nowy ele a jego id to: ${NowyEle.getAttribute("id")}`);
+
+
+</script>
+</body>
+</html>
