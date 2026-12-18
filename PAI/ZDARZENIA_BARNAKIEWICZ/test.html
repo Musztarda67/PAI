@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<label>Wybierz kolor tła :</label>
+<select id="wyborKoloru">
+<option value="white">Biały (domyślny)</option>
+<option value="lightblue">Jasnoniebieski</option>
+<option value="lightgreen">Jasnozielony</option>
+<option value="lightyellow">Jasnożółty</option>
+</select>
+
+<script>
+    const lista = document.getElementById("wyborKoloru");
+    // Zdarzenie onchange uruchamia się po wybraniu nowej opcji z listy
+    /*alert (lista.length);
+    for (let wartosc of lista){
+        alert (wartosc.value); //ważne musis miec value
+    };
+    for (let indeks in lista){
+        document.write("Indeks: "+indeks+" Wartosc: "+lista[indeks].value);
+    };*/
+    lista.onchange = function() {
+        // Pobranie wartości (value) aktualnie wybranej opcji
+        const wybranyKolor = lista.value;
+        // Zmiana koloru tła całej sekcji body
+        document.body.style.backgroundColor = wybranyKolor;
+    };
+</script>
+
+
+</body>
+</html>

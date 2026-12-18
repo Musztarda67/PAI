@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p>Kliknij w pole i naciśnij jakiś klawisz</p>
+<input type="text" id="poleKlawisz">
+<!-- Paragraf, w którym pojawi się komunikat -->
+<p id="komunikat"></p>
+<script>
+// Pobranie pola tekstowego oraz paragrafu na komunikat
+const pole = document.getElementById("poleKlawisz");
+const tekstKomunikatu = document.getElementById("komunikat");
+// Zdarzenie onkeydown uruchamia się w momencie wciśnięcia dowolnego klawisza
+pole.onkeydown = function() {
+    // Wyświetlenie komunikatu na stronie
+    tekstKomunikatu.textContent = "Naciśnięto klawisz!";
+};
+</script>
+</body>
+</html>   

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>zad z onchange</title>
+</head>
+<body>
+<label>Wybierz poziom trudności :</label>
+<select id="poziom">
+<option value="Łatwy">Łatwy</option>
+<option value="Średni">Średni</option>
+<option value="Trudny">Trudny</option>
+</select>
+<p id="komunikat"></p>
+<script>
+const poziomSelect = document.getElementById("poziom");
+const komunikat = document.getElementById("komunikat");
+poziomSelect.onchange = function() {
+komunikat.textContent = "Wybrano poziom: " + poziomSelect.value;   
+};
+</script>
+
+</body>
+</html>

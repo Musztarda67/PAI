@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<button id="btn2">Kliknij mnie</button>
+<p id="wynik2"></p>
+<script>
+const btn2 = document.getElementById("btn2");
+const wynik2 = document.getElementById("wynik2");
+// addEventListener: obie funkcje DZIAŁAJĄ po kolei
+btn2.addEventListener("click", function() {
+    wynik2.textContent = "Pierwsza ";
+});
+btn2.addEventListener("click", function() {
+    wynik2.textContent += "i druga!";
+});
+</script>
+</body>
+</html>

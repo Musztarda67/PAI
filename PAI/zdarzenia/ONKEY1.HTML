@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body id="body">
+    <input type="text" id="pole">
+    <p id="wynik"></p>
+    <script>
+        let wynik1 =  document.getElementById("wynik");
+        let pole1 = document.getElementById("pole");
+        pole1.onkeydown = function(){
+            wynik1.style.color ="BLACK";
+            wynik1.innerHTML = `<h1>SWAMP IZO!! SWAMP IZO! SWAMP IZO!! SWAMP IZO!<BR>
+                                    SWAMP IZO!! SWAMP IZO! SWAMP IZO!! SWAMP IZO!<BR>
+                                    SWAMP IZO!! SWAMP IZO! SWAMP IZO!! SWAMP IZO!<BR>
+                                    SWAMP IZO!! SWAMP IZO! SWAMP IZO!! SWAMP IZO!<BR>
+                 ILOSC ZNAKOW W INPUT: ${(pole1.value).length}</h1>`;
+            document.getElementById("body").style.backgroundColor = "WHITE";
+        }
+        pole1.onkeyup = function(){
+            wynik1.style.color ="white";
+            wynik1.innerHTML = `<h1>AYY SWAMP?? AYY SWAMP?? AYY SWAMP?? AYY SWAMP??<br>
+                <h1>AYY SWAMP?? AYY SWAMP?? AYY SWAMP?? AYY SWAMP??<br>
+                    <h1>AYY SWAMP?? AYY SWAMP?? AYY SWAMP?? AYY SWAMP??<br>
+                        <h1>AYY SWAMP?? AYY SWAMP?? AYY SWAMP?? AYY SWAMP??<br>
+                 ILOSC ZNAKOW W INPUT: ${(pole1.value).length}</h1>`;
+            document.getElementById("body").style.backgroundColor = "BLACK";
+            
+        }
+
+    </script>
+    
+</body>
+</html>

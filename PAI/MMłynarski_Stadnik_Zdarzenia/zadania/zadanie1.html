@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document</title>
+<style>
+.karta {
+    display: inline-block;
+    text-align: center;
+    line-height: 90px;
+    margin: 5px;
+    width: 90px;
+    height: 90px;
+    font-size: 18px;
+    border-radius: 5px;
+    border: 2px solid black;
+    transition: all 0.3s ease; /* płynne przejście */
+}
+.podswietlona {
+    background-color: gold;
+    color: darkred;
+    transform: scale(1.05);
+}
+</style>
+</head>
+<body>
+<div class="karta">Kart 1</div>
+<div class="karta">Kart 2</div>
+<div class="karta">Kart 3</div>
+
+<script>
+const karty = document.querySelectorAll(".karta");
+
+karty.forEach(function(karta) {
+    karta.addEventListener("mouseover", function(event) {
+        event.target.classList.add("podswietlona");
+    });
+    karta.addEventListener("mouseout", function(event) {
+        event.target.classList.remove("podswietlona");
+    });
+});
+</script>
+</body>
+</html>

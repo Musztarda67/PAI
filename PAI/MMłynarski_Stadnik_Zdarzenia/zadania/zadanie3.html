@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Porównywanie tekstów</title>
+</head>
+<body>
+
+    <form id="formularz">
+        <input id="tekst1" placeholder="Podaj pierwszy tekst">
+        <input id="tekst2" placeholder="Podaj drugi tekst">
+
+        <button type="submit">Porównaj</button>
+    </form>
+
+    <p id="wynik"></p>
+
+    <script>
+        const formularz = document.getElementById("formularz");
+        const tekst1 = document.getElementById("tekst1");
+        const tekst2 = document.getElementById("tekst2");
+        const wynik = document.getElementById("wynik");
+
+        formularz.addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            const pierwszyTekst = tekst1.value.trim();
+            const drugiTekst = tekst2.value.trim();
+
+            if (pierwszyTekst.length == 0 && drugiTekst.length == 0) {
+                wynik.innerHTML = "Wpisz teksty do porównania!";
+                wynik.style.color = "red";
+            }
+            else if (pierwszyTekst == drugiTekst) {
+                wynik.innerHTML = "Teksty są takie same!";
+                wynik.style.color = "green";
+            }
+            else {
+                wynik.innerHTML = "Teksty są różne!";
+                wynik.style.color = "yellow";
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="pole">
+    <p id="wynik"></p>
+    <script>
+        let wynik1 =  document.getElementById("wynik");
+        let pole1 = document.getElementById("pole");
+        pole1.onkeyup = function(){
+            wynik1.innerText = this.value;
+        }
+
+    </script>
+    
+</body>
+</html>

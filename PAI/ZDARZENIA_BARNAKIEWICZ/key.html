@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>zad z key</title>
+</head>
+<body>
+<input type="text" id="pole">
+<p id="wynik"></p>
+<script>
+document.getElementById("pole").onkeyup = function() {
+document.getElementById("wynik"). innerHTML = this.value; //bedzie wypisywac pod spodem to co wpisujemy w input
+};
+</script>
+</body>
+</html>

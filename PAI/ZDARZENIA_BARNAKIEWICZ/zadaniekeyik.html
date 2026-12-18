@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>licznik</title>
+</head>
+<body>
+  <input type="text" id="poleTekst">
+  <p>Liczba wpisanych znaków: <p id="licznik">0</p></p>
+
+  <script>
+    const pole = document.getElementById("poleTekst");
+    const licznik = document.getElementById("licznik");
+
+    pole.onkeyup = function() {
+      const iloscZnakow = pole.value.length;
+      licznik.textContent = iloscZnakow;
+    };
+  </script>
+</body>   
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input id="pole" placeholder="Naciśnij Enter albo Escape">
+    <p id="informacja"></p>
+
+    <script>
+        const pole = document.getElementById("pole");
+        const informacja = document.getElementById("informacja");
+
+        pole.addEventListener("keydown", function (event) {
+            if (event.key === " ") {
+                event.preventDefault();
+                informacja.innerHTML = "Spacje są zablokowane.";
+                return;
+            }
+            if (event.key === "Enter") {
+                informacja.innerHTML = "Naciśnięto klawisz: " + event.key +
+                    "<br>Wpisałeś: " + event.target.value;
+            } else if (event.key === "Escape") {
+                event.target.value = "";
+                informacja.innerHTML = "Naciśnięto klawisz: " + event.key +
+                    "<br>Pole zostało wyczyszczone.";
+            } else {
+                informacja.innerHTML = "Naciśnięto klawisz: " + event.key;
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="przycisk">Zmien tekst naglowka</button>
+    <p id="nag">Poczatkowy tekst naglowka</p>
+    <script>
+    const btn = document.getElementById("przycisk");
+    const naglowek = document.getElementById("nag");
+    btn.onclick = function(){
+        naglowek.textContent = "Javascript jest super";
+    };
+    
+
+
+    </script>
+    
+</body>
+</html>

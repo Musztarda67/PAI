@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        p#lol{
+            color: blue;
+        }
+        div#kwadrat{
+            width: 50px;
+            height: 50px;
+            background-color: aquamarine;
+        }
+    </style>
+    <div id="kwadrat"></div>
+    <p id="lol">Najedz na mnie</p>
+    <script>
+    let tekst = document.getElementById("lol");
+    tekst.onmouseover = function(){
+        tekst.style.color = "red"
+    };
+
+    tekst.onmouseout = function(){
+        tekst.style.color = tekst.getAttribute("color");
+    };
+    let kwadrat = document.getElementById("kwadrat");
+    kwadrat.onmouseover = function(){
+        kwadrat.style.backgroundColor = "orange";
+    }
+
+    </script>
+ 
+    <script></script>
+    
+</body>
+</html>

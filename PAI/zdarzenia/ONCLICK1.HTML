@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <label>Wybierz kolor</label>
+   <select id="kolorbody">
+<option value="white">BIALY</option>
+<option value="red">CZERWONY</option>
+<option value="orange">POMARANCZOWY</option>
+<option value="green">ZIELONY</option>
+   </select>   
+   
+   <script>
+    const kolory = document.getElementById("kolorbody");
+
+    kolory.onchange = function(){
+        const wybrany = kolory.value;
+        document.body.style.background = wybrany;
+
+    };
+    /*
+for (const element of kolory) {
+                document.write(`<BR> ${element.value}`);
+        }
+    for (const element in kolory) {
+                document.write(kolory[element].value);
+        }
+                */
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

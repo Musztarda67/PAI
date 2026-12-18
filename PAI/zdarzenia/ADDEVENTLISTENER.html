@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        p#paragraf{
+            background-color: aqua;
+            width: 100px;
+        }
+    </style>
+</head>
+<body>
+    <p id ="paragraf">Najdz na mnie</p>
+    <button id="przycisk">KLIKNIJ MNIE!</button>
+    <script>
+const btn = document.getElementById("przycisk");
+const paragraf  = document.getElementById("paragraf");
+paragraf.addEventListener("mouseover",function(){
+    alert("Najechales na mnie");
+})
+btn.addEventListener("click",function(){
+    alert("WCISNALES MNIE 1")
+})
+
+btn.addEventListener("click",function(){
+    alert("WCISNALES MNIE 2")
+})
+
+
+    </script>
+    
+</body>
+</html>

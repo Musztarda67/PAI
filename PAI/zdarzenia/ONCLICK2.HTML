@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+        <label>Wybierz poziom: </label>
+    <select  id="wybor">
+        <option value="latwy">latwy</option>
+        <option value="sredni">sredni</option>
+        <option value="trudny">trudny</option>
+    </select>
+    <p id="paragraf"></p>
+    <script>
+        let poziom = document.getElementById("wybor");
+        let paragraf = document.getElementById("paragraf");
+        poziom.onchange = function(){
+            paragraf.textContent = `Wybrano kolor: ${poziom.value}`
+            
+        }
+
+    </script>    
+</body>
+</html>

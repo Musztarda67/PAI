@@ -1,0 +1,25 @@
+<select id="kolor">
+    <option value="">Wybierz kolor</option>
+    <option value="red">Czerwony</option>
+    <option value="blue">Niebieski</option>
+    <option value="green">Zielony</option>
+</select>
+
+<p id="komunikat">Nie wybrano koloru.</p>
+
+<script>
+    const select = document.getElementById("kolor");
+    const komunikat = document.getElementById("komunikat");
+
+    select.addEventListener("change", function (event) {
+        const kolor = event.target.value;
+
+        if (kolor === "") {
+            komunikat.innerHTML = "Nie wybrano koloru.";
+            komunikat.style.color = "black";
+        } else {
+            komunikat.innerHTML = "Wybrano kolor: " + kolor;
+            komunikat.style.color = kolor;
+        }
+    });
+</script>
